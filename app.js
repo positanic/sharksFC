@@ -54,6 +54,16 @@
     const fx = cfg.nextFixture;
     if (!fx) return;
 
+    const recordEl = document.getElementById("teamRecordBadge");
+    if (recordEl) {
+      if (cfg.teamRecord && cfg.teamRecord.trim()) {
+        recordEl.textContent = cfg.teamRecord.trim();
+        recordEl.hidden = false;
+      } else {
+        recordEl.hidden = true;
+      }
+    }
+
     const leagueEl = document.getElementById("leagueLabel");
     const oppEl = document.getElementById("opponentName");
     const kickoffTimeEl = document.getElementById("fixtureKickoffTime");
@@ -62,6 +72,7 @@
     const mapsEl = document.getElementById("fixtureMapsLink");
     const notesEl = document.getElementById("fixtureNotes");
     const prevEl = document.getElementById("fixturePrevMeeting");
+    const previewEl = document.getElementById("fixtureMatchPreview");
 
     const kickoff = new Date(fx.dateTime);
 
@@ -101,6 +112,10 @@
     if (prevEl) {
       prevEl.textContent = fx.previousMeeting || "";
       prevEl.hidden = !fx.previousMeeting;
+    }
+    if (previewEl) {
+      previewEl.textContent = fx.matchPreview || "";
+      previewEl.hidden = !fx.matchPreview || !fx.matchPreview.trim();
     }
 
     // Countdown updater

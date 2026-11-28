@@ -21,6 +21,12 @@ window.SHARKS_CONFIG = {
   },
 
   // -------------------------------------------------------
+  // TEAM RECORD (W-D-L)
+  // Updated automatically every Monday morning
+  // -------------------------------------------------------
+  teamRecord: "0-0-0",
+
+  // -------------------------------------------------------
   // NEXT FIXTURE & COUNTDOWN
   // Use ISO-8601 format with Ottawa timezone offset:
   //   EST (winter): -05:00  |  EDT (summer): -04:00
@@ -33,7 +39,9 @@ window.SHARKS_CONFIG = {
     venueAddress: "2451 Riverside Dr, Ottawa, ON",
     mapsUrl: "https://www.google.com/maps/search/?api=1&query=RA+Centre+2451+Riverside+Dr+Ottawa+ON",
     notes: "Arrive 15 min early • Indoor dome turf",
-    previousMeeting: "Last meeting: Sharks FC 6–3 Average Joes"
+    previousMeeting: "Last meeting: Sharks FC 6–3 Average Joes",
+    // Optional 1-2 sentence motivational match preview (updated every Monday)
+    matchPreview: ""
   },
 
   // -------------------------------------------------------
