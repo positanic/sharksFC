@@ -41,7 +41,7 @@ window.SHARKS_CONFIG = {
     notes: "Arrive 15 min early • Indoor dome turf",
     previousMeeting: "Last meeting: Sharks FC 6–3 Average Joes",
     // Optional 1-2 sentence motivational match preview (updated every Monday)
-    matchPreview: ""
+    matchPreview: "Season opener in Division 5 with both sides starting level at 0-0-0 (0 GF, 0 GA). Sharks FC took the last meeting 6–3 in November — bring that same energy under the RA Centre dome and start Winter 2026 with three points!"
   },
 
   // -------------------------------------------------------
