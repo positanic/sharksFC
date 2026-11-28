@@ -56,10 +56,10 @@
 
     const leagueEl = document.getElementById("leagueLabel");
     const oppEl = document.getElementById("opponentName");
+    const kickoffTimeEl = document.getElementById("fixtureKickoffTime");
     const dateEl = document.getElementById("fixtureDateText");
     const venueEl = document.getElementById("fixtureVenueName");
     const mapsEl = document.getElementById("fixtureMapsLink");
-    const kitEl = document.getElementById("fixtureKitNote");
     const notesEl = document.getElementById("fixtureNotes");
     const prevEl = document.getElementById("fixturePrevMeeting");
 
@@ -68,18 +68,21 @@
     if (leagueEl) leagueEl.textContent = fx.leagueLabel || "Ottawa Footy Sevens";
     if (oppEl) oppEl.textContent = fx.opponent || "TBD";
 
-    if (dateEl && !isNaN(kickoff.getTime())) {
+    if (!isNaN(kickoff.getTime())) {
       const dateStr = kickoff.toLocaleDateString("en-CA", {
         weekday: "long",
         month: "short",
         day: "numeric",
         year: "numeric"
       });
-      const timeStr = kickoff.toLocaleTimeString("en-CA", {
-        hour: "numeric",
-        minute: "2-digit"
-      });
-      dateEl.textContent = `${dateStr} • ${timeStr}`;
+      const timeStr = kickoff
+        .toLocaleTimeString("en-US", {
+          hour: "numeric",
+          minute: "2-digit",
+          hour12: true
+        });
+      if (kickoffTimeEl) kickoffTimeEl.textContent = timeStr;
+      if (dateEl) dateEl.textContent = dateStr;
     }
 
     if (venueEl) venueEl.textContent = fx.venueName || "TBD";
@@ -91,7 +94,6 @@
         mapsEl.hidden = true;
       }
     }
-    if (kitEl) kitEl.textContent = fx.kitNote || "Yellow / Blue";
     if (notesEl) {
       notesEl.textContent = fx.notes || "";
       notesEl.hidden = !fx.notes;

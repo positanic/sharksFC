@@ -278,6 +278,49 @@ body {
   margin: 0 6px;
 }
 
+.kickoff-callout {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 2px 0 12px;
+  padding: 10px 14px;
+  background: linear-gradient(135deg, rgba(255, 224, 71, 0.2) 0%, rgba(255, 224, 71, 0.08) 100%);
+  border: 1.5px solid var(--shark-yellow);
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+.kickoff-time-block {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+
+.kickoff-label {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--shark-yellow);
+  margin-bottom: 3px;
+}
+
+.kickoff-time {
+  font-size: clamp(24px, 4.5vw, 30px);
+  font-weight: 900;
+  letter-spacing: -0.01em;
+  color: #ffffff;
+}
+
+.kickoff-date-block {
+  padding-left: 12px;
+  border-left: 1px solid rgba(255, 224, 71, 0.35);
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #e8f0ff;
+}
+
 .fixture-meta {
   display: flex;
   flex-direction: column;

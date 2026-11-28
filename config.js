@@ -32,7 +32,6 @@ window.SHARKS_CONFIG = {
     venueName: "RA Centre Turf (Field 1)",
     venueAddress: "2451 Riverside Dr, Ottawa, ON",
     mapsUrl: "https://www.google.com/maps/search/?api=1&query=RA+Centre+2451+Riverside+Dr+Ottawa+ON",
-    kitNote: "Yellow / Blue Half-and-Half",
     notes: "Arrive 15 min early • Indoor dome turf",
     previousMeeting: "Last meeting: Sharks FC 6–3 Average Joes"
   },
@@ -52,14 +51,6 @@ window.SHARKS_CONFIG = {
     {
       label: "Division 5 Table",
       url: "https://www.ottawafootysevens.com/team_leagueTable.seam?teamId=30189"
-    },
-    {
-      label: "Roster",
-      url: "https://www.ottawafootysevens.com/team_players.seam?teamId=30189"
-    },
-    {
-      label: "Team Finances",
-      url: "https://www.ottawafootysevens.com/team_finances.seam?teamId=30189"
     }
   ]
 };
