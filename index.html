@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sharks FC — Ottawa Footy Sevens</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="page-wrap">
+    <!-- =====================================================
+         OPTIONAL ANNOUNCEMENT BANNER
+         Controlled in config.js (hidden by default)
+         ===================================================== -->
+    <section id="announcementBanner" class="announcement-banner" role="alert" hidden>
+      <div class="announcement-body">
+        <div class="announcement-top">
+          <span id="announcementBadge" class="announcement-badge">CAPTAIN'S NOTE</span>
+          <span id="announcementTitle" class="announcement-title"></span>
+        </div>
+        <p id="announcementMessage" class="announcement-message"></p>
+        <a id="announcementLink" class="announcement-link" href="#" target="_top" rel="noopener noreferrer" hidden></a>
+      </div>
+      <button id="announcementDismiss" class="announcement-dismiss" type="button" aria-label="Dismiss announcement">&times;</button>
+    </section>
+
+    <!-- =====================================================
+         HERO & NEXT FIXTURE SPOTLIGHT
+         ===================================================== -->
+    <section class="hero-card">
+      <header class="hero-header">
+        <div class="brand-group">
+          <img class="team-logo" src="./SharksFC.png" alt="Sharks FC Crest" />
+          <div class="brand-text">
+            <h1>Sharks FC</h1>
+            <p id="leagueLabel" class="brand-subtitle">Sunday Winter Mens @ uOttawa • Division 5</p>
+          </div>
+        </div>
+        <button class="btn-pk-launch" type="button" data-open-pk>
+          <span>⚽</span>
+          <span>Play PK Shootout</span>
+        </button>
+      </header>
+
+      <div class="fixture-section">
+        <div class="fixture-info">
+          <div class="fixture-eyebrow">
+            <span class="live-dot"></span>
+            <span>Next Fixture</span>
+          </div>
+          <h2 class="matchup-line">
+            Sharks FC <span class="matchup-vs">vs</span> <span id="opponentName">Average Joes</span>
+          </h2>
+
+          <div class="fixture-meta">
+            <div class="fixture-meta-row">
+              <span>📅</span>
+              <strong id="fixtureDateText">Sunday, Nov 29, 2026 • 7:00 PM</strong>
+            </div>
+            <div class="fixture-meta-row">
+              <span>📍</span>
+              <strong id="fixtureVenueName">RA Centre Turf (Field 1)</strong>
+              <a id="fixtureMapsLink" class="maps-link" href="#" target="_blank" rel="noopener noreferrer">Open in Maps ↗</a>
+            </div>
+            <div class="fixture-meta-row">
+              <span>👕</span>
+              <span>Kit: <strong id="fixtureKitNote">Yellow / Blue Half-and-Half</strong></span>
+            </div>
+            <div id="fixtureNotes" class="fixture-meta-row"></div>
+            <span id="fixturePrevMeeting" class="prev-meeting-chip"></span>
+          </div>
+        </div>
+
+        <div class="countdown-box" aria-live="polite">
+          <div id="countdownStatus" class="countdown-status">Countdown to Kickoff</div>
+          <div class="countdown-grid">
+            <div class="cd-unit">
+              <span id="cdDays" class="cd-num">00</span>
+              <span class="cd-label">Days</span>
+            </div>
+            <div class="cd-unit">
+              <span id="cdHours" class="cd-num">00</span>
+              <span class="cd-label">Hrs</span>
+            </div>
+            <div class="cd-unit">
+              <span id="cdMins" class="cd-num">00</span>
+              <span class="cd-label">Min</span>
+            </div>
+            <div class="cd-unit">
+              <span id="cdSecs" class="cd-num">00</span>
+              <span class="cd-label">Sec</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <nav id="quickLinks" class="quick-links" aria-label="Ottawa Footy Sevens quick links"></nav>
+    </section>
+
+    <!-- =====================================================
+         PENALTY SHOOTOUT MINI-GAME LAUNCHER
+         ===================================================== -->
+    <section class="game-banner">
+      <div class="game-banner-info">
+        <h2>🦈 Sharks FC Penalty Shootout</h2>
+        <p>Warm up your finishing before Sunday! Tap/click the net or swipe up from the ball on mobile &amp; desktop.</p>
+      </div>
+      <div class="game-banner-actions">
+        <div class="best-streak-badge">
+          Best Streak: <strong id="bestStreakValue">0</strong>
+        </div>
+        <button class="btn-pk-launch" type="button" data-open-pk>
+          <span>Step Up to the Spot ⚽</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         PREMIER LEAGUE TABLE (SCOREAXIS)
+         ===================================================== -->
+    <section class="section-card">
+      <div class="section-card-header">
+        <h2>🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League Table</h2>
+        <span class="section-tag">Live Standings</span>
+      </div>
+      <div class="scoreaxis-wrap">
+        <!--
+          =====================================================
+          PASTE YOUR SCOREAXIS PREMIER LEAGUE EMBED CODE BELOW
+          =====================================================
+          1. Visit https://www.scoreaxis.com/ -> Free Widgets -> League Table
+          2. Choose "Premier League" and copy the full HTML + <script> snippet
+          3. Replace the placeholder div below with your copied snippet.
+          Because this page is hosted on positanic.com (not Footy Sevens),
+          the ScoreAxis <script> tag will run normally!
+        -->
+        <div id="scoreaxis-placeholder" style="padding:20px 14px;text-align:center;color:#334155;font-size:14px;line-height:1.5;">
+          <strong>ScoreAxis Premier League Table Slot</strong><br />
+          Paste your generated ScoreAxis League Table embed snippet (both the <code>&lt;div&gt;</code> and <code>&lt;script&gt;</code>)
+          inside <code>index.html</code> right here, and the live Premier League standings will render automatically.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================
+       PENALTY SHOOTOUT MODAL
+       ===================================================== -->
+  <div id="pkModalBackdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="pkModalTitle" hidden>
+    <div class="pk-modal">
+      <div class="pk-modal-header">
+        <div class="pk-title-group">
+          <img src="./SharksFC.png" alt="Sharks FC" />
+          <h3 id="pkModalTitle">Sharks FC PK Shootout</h3>
+        </div>
+        <div class="pk-header-controls">
+          <button id="pkSoundBtn" class="pk-icon-btn" type="button">🔊 Sound</button>
+          <button id="pkCloseBtn" class="pk-close-btn" type="button" aria-label="Close game">&times;</button>
+        </div>
+      </div>
+
+      <div class="pk-hud">
+        <div class="pk-mode-tabs" role="tablist">
+          <button class="pk-mode-btn active" type="button" data-pk-mode="shootout">5-Kick Shootout</button>
+          <button class="pk-mode-btn" type="button" data-pk-mode="streak">Endless Streak</button>
+        </div>
+        <div class="pk-scoreboard">
+          <div id="pkDots" class="pk-dots"></div>
+          <span id="pkScoreText">0 / 0</span>
+        </div>
+      </div>
+
+      <div class="pk-canvas-wrap">
+        <canvas id="pkCanvas"></canvas>
+      </div>
+
+      <div class="pk-footer">
+        <span><strong>Controls:</strong> Click/tap anywhere in the net, or drag/swipe up from the ball to curve it.</span>
+        <button id="pkRestartBtn" class="pk-restart-btn" type="button">Play Again</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./config.js"></script>
+  <script src="./app.js"></script>
+  <script src="./pk-game.js"></script>
+</body>
+</html>
